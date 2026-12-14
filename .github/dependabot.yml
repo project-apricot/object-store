@@ -17,7 +17,14 @@ updates:
       microsoft-extensions:
         patterns:
           - "Microsoft.Extensions.*"
+        update-types:
+          - minor
+          - patch
+
     ignore:
+      - dependency-name: "Microsoft.Extensions.*"
+        update-types:
+          - "version-update:semver-major"
       - dependency-name: "xunit*"
       - dependency-name: "Microsoft.NET.Test.Sdk"
       - dependency-name: "coverlet.*"
